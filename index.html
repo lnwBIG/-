@@ -1,0 +1,2085 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>⚖️ คลังข้อสอบเตรียมสอบข้าราชการ (ภาค ข) — นิติกรปฏิบัติการ</title>
+  <style>
+    :root {
+      /* Dignified, calm cool-slate & deep-indigo/teal palette */
+      --bg: #eef2f6;
+      --surface: #ffffff;
+      --surface-2: #e4eaf1;
+      --surface-subtle: #f5f8fb;
+      --text: #1b2633;
+      --muted: #58697d;
+      --primary: #24476e;
+      --primary-hover: #1b3654;
+      --primary-soft: #e2ebf5;
+      --accent: #2c6278;
+      --accent-soft: #e0eef3;
+      --warn: #4b5d73;
+      --warn-soft: #e7ecf2;
+      --danger: #8f3434;
+      --danger-soft: #f7e6e6;
+      --success: #235c54;
+      --success-soft: #e1f0ed;
+      --border: #d3dde8;
+      --shadow: 0 4px 16px rgba(27, 38, 51, 0.05);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans Thai", "Sarabun", system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 22px 18px 68px;
+    }
+
+    header.topbar {
+      background: linear-gradient(135deg, #1b3552 0%, #24476e 58%, #2c6278 100%);
+      color: #f6f9fc;
+      border-radius: 18px;
+      padding: 20px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .topbar-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .topbar h1 {
+      margin: 4px 0 2px;
+      font-size: 1.38rem;
+      font-weight: 700;
+      line-height: 1.38;
+      color: #ffffff;
+    }
+
+    .topbar p {
+      margin: 0;
+      color: rgba(246, 249, 252, 0.86);
+      font-size: 0.9rem;
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .nav-btn {
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.1);
+      color: #f6f9fc;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-btn:hover { background: rgba(255, 255, 255, 0.2); }
+    .nav-btn.active { background: #ffffff; color: var(--primary); border-color: #ffffff; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--text);
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .badge-primary { background: var(--primary-soft); color: var(--primary); }
+    .badge-accent { background: var(--accent-soft); color: var(--accent); }
+    .badge-warn { background: var(--warn-soft); color: var(--warn); }
+    .badge-danger { background: var(--danger-soft); color: var(--danger); }
+    .badge-success { background: var(--success-soft); color: var(--success); }
+
+    .btn {
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      line-height: 1.35;
+    }
+
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-accent:hover:not(:disabled) { filter: brightness(0.95); }
+    .btn-outline { background: var(--surface); color: var(--text); border-color: var(--border); }
+    .btn-outline:hover:not(:disabled) { background: var(--surface-2); }
+    .btn-soft-danger { background: var(--danger-soft); color: var(--danger); border-color: #e6c5c5; }
+
+    .agency-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .agency-card {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .agency-card:hover {
+      border-color: #9bb4ce;
+      box-shadow: 0 6px 18px rgba(27, 38, 51, 0.07);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+    }
+
+    .subcat-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 12px;
+    }
+
+    .sub-item {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sub-item.has-questions {
+      border-color: #b7d2cd;
+      background: #f8fbfa;
+    }
+
+    .sub-item-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+      line-height: 1.45;
+      color: var(--text);
+    }
+
+    .sub-item-meta {
+      margin-top: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+
+    .notice-box {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+    }
+
+    .notice-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .notice-cell {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .notice-cell-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .notice-cell-val {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 2px;
+    }
+
+
+    .notice-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 12px;
+    }
+
+    .notice-doc-frame {
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .notice-doc-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 10px 14px;
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .notice-doc-embed {
+      width: 100%;
+      height: 460px;
+      border: 0;
+      display: block;
+      background: #f8fafc;
+    }
+
+    .notice-text-preview {
+      padding: 16px;
+      max-height: 420px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: var(--text);
+    }
+
+    .more-panel {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+    }
+
+    .info-list {
+      margin: 6px 0 0;
+      padding-left: 18px;
+    }
+
+    .info-list li {
+      margin-bottom: 5px;
+      line-height: 1.65;
+      font-size: 0.9rem;
+    }
+
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      padding: 12px 14px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .controls-bar label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    select, input[type="text"], textarea {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      line-height: 1.55;
+      background: #ffffff;
+      color: var(--text);
+    }
+
+    select { width: auto; min-width: 190px; }
+    textarea { min-height: 120px; resize: vertical; }
+
+    .question-box {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      background: #ffffff;
+    }
+
+    .q-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .q-stem {
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.7;
+      margin-bottom: 16px;
+      white-space: pre-line;
+    }
+
+    .choices {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .choice-btn {
+      text-align: left;
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 11px;
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.96rem;
+      line-height: 1.62;
+      cursor: pointer;
+    }
+
+    .choice-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--surface-subtle);
+    }
+
+    .choice-btn.selected { border-color: var(--primary); background: var(--primary-soft); font-weight: 700; }
+    .choice-btn.correct { border-color: var(--success); background: var(--success-soft); color: #173f39; font-weight: 700; }
+    .choice-btn.wrong { border-color: var(--danger); background: var(--danger-soft); color: #692222; }
+
+    .explanation-box {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 11px;
+      background: var(--accent-soft);
+      border: 1px solid #c2dce6;
+      line-height: 1.68;
+      font-size: 0.94rem;
+    }
+
+    .q-nav-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .q-dot {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+
+    .q-dot.current { outline: 2px solid var(--primary); border-color: var(--primary); }
+    .q-dot.answered { background: var(--primary-soft); color: var(--primary); border-color: #b4c7dc; }
+    .q-dot.flagged { background: var(--warn-soft); color: var(--warn); border-color: #c7d1dc; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; line-height: 1.55; }
+    th { background: var(--surface-subtle); font-weight: 700; }
+
+    .stat-num { font-size: 1.5rem; font-weight: 800; color: var(--primary); margin-top: 4px; }
+    .hidden { display: none !important; }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #1b2633;
+      color: #ffffff;
+      padding: 11px 16px;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+      z-index: 999;
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="topbar-top">
+        <div>
+          <span class="badge badge-accent">⚖️ ภาค ข — ตำแหน่งนิติกรปฏิบัติการ</span>
+          <h1 id="topTitleText">เลือกหน่วยงานเพื่อเข้าคลังข้อสอบ</h1>
+          <p id="topSubtitleText">กรมสรรพากร • สำนักงานศาลยุติธรรม • สำนักงานอัยการสูงสุด</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <button class="btn btn-outline hidden" id="backToAgenciesBtn" style="background:#ffffff; color:var(--primary);">🏛️ ← เปลี่ยนหน่วยงาน</button>
+          <div id="headerStatsSummary" style="font-size: 0.88rem; opacity: 0.92;"></div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs hidden" id="mainNavTabs" aria-label="เมนูภายในหน่วยงาน">
+        <button class="nav-btn active" data-tab="hub">📚 1. เลือกหมวดข้อสอบ</button>
+        <button class="nav-btn" data-tab="exam">📝 2. ห้องทำข้อสอบ</button>
+        <button class="nav-btn" data-tab="stats">📊 3. สถิติ & ข้อผิด</button>
+        <button class="nav-btn" data-tab="manage">➕ 4. เพิ่ม / นำเข้าโจทย์</button>
+      </nav>
+    </header>
+
+    <!-- LANDING: SELECT AGENCY -->
+    <section id="screen-agencies">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <span class="badge badge-primary">🏛️ หน้าแรก</span>
+            <h2 class="card-title" style="margin-top: 6px;">⚖️ เลือกหน่วยงานที่ต้องการเตรียมสอบ (นิติกรปฏิบัติการ)</h2>
+            <div class="muted">คลิกเข้าคลังข้อสอบของหน่วยงานที่สนใจได้ทันที</div>
+          </div>
+        </div>
+        <div id="agencyCardsGrid" class="agency-grid"></div>
+      </div>
+    </section>
+
+    <!-- INSIDE SELECTED AGENCY -->
+    <div id="screen-agency-workspace" class="hidden">
+      <!-- TAB 1: CLEAN HUB -->
+      <section id="tab-hub">
+        <div class="card" style="padding: 16px 20px;">
+          <div class="card-header" style="margin-bottom: 0;">
+            <div>
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <span class="badge badge-primary" id="activeAgencyBadge">หน่วยงาน</span>
+                <span class="badge badge-accent" id="agencyTotalBadge"></span>
+              </div>
+              <h2 class="card-title" id="activeAgencyTitle" style="margin-top: 6px;"></h2>
+            </div>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+              <button class="btn btn-outline" id="toggleNoticeBtn">📜 ประกาศรับสมัคร</button>
+              <button class="btn btn-outline" id="toggleAgencyMoreBtn">ℹ️ รายละเอียด</button>
+              <button class="btn btn-primary" id="startAllAgencyExamBtn">🚀 ทำข้อสอบรวมทุกหมวด</button>
+            </div>
+          </div>
+          <div id="agencyNoticePanel" class="notice-box hidden"></div>
+          <div id="agencyMorePanel" class="more-panel hidden"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">🗂️ หมวดข้อสอบ</h3>
+            </div>
+            <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+              <button class="btn btn-primary" id="filterReadyBtn" style="padding:6px 11px; font-size:0.84rem;" onclick="setReadyFilter('READY')">พร้อมทำก่อน</button>
+              <button class="btn btn-outline" id="filterAllSubBtn" style="padding:6px 11px; font-size:0.84rem;" onclick="setReadyFilter('ALL')">ทุกหมวด</button>
+              <button class="btn btn-outline" id="toggleDomainFilterBtn" style="padding:6px 11px; font-size:0.84rem;" onclick="toggleDomainFilterBar()">กรองกลุ่มวิชา</button>
+            </div>
+          </div>
+
+          <div id="domainFilterBar" class="hidden" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; padding:10px 12px; background:var(--surface-subtle); border-radius:10px; border:1px solid var(--border);"></div>
+          <div id="subcategoriesGrid"></div>
+        </div>
+      </section>
+
+      <!-- TAB 2: EXAM ROOM -->
+      <section id="tab-exam" class="hidden">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title" id="examSessionTitle">📝 ห้องทำข้อสอบ</h2>
+              <div class="muted" id="examSessionSubtitle">เลือกหมวดและโหมด แล้วกดเริ่มทำ</div>
+            </div>
+            <div id="timerDisplay" class="badge badge-warn" style="font-size: 0.92rem;">⏱️ 00:00</div>
+          </div>
+
+          <div id="examSetupBar" class="controls-bar">
+            <div>
+              <div class="muted" style="margin-bottom: 4px; font-size:0.82rem;">หมวดข้อสอบ</div>
+              <select id="examSubcatSelect"></select>
+            </div>
+            <div>
+              <div class="muted" style="margin-bottom: 4px; font-size:0.82rem;">โหมด</div>
+              <select id="examModeSelect">
+                <option value="practice">ฝึกทำ (เฉลยทันที)</option>
+                <option value="mock">จำลองสอบ (ตรวจตอนส่ง)</option>
+              </select>
+            </div>
+            <div style="padding-top: 16px;">
+              <label><input type="checkbox" id="shuffleQuestionsChk" checked /> สุ่มข้อ</label>
+            </div>
+            <div style="padding-top: 16px;">
+              <label><input type="checkbox" id="shuffleChoicesChk" /> สุ่มตัวเลือก</label>
+            </div>
+            <div style="padding-top: 14px; margin-left: auto;">
+              <button class="btn btn-primary" id="beginExamBtn">▶️ เริ่มทำข้อสอบ</button>
+            </div>
+          </div>
+
+          <div id="examArena" class="hidden">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+              <span class="muted" id="activeSessionSummary" style="font-weight:600;"></span>
+              <button class="btn btn-outline" id="reopenSetupBtn" style="padding:5px 10px; font-size:0.82rem;">⚙️ เปลี่ยนหมวด/ตั้งค่า</button>
+            </div>
+
+            <div class="question-box">
+              <div class="q-meta">
+                <div>
+                  <span class="badge badge-primary" id="qProgressBadge">ข้อที่ 1 / 10</span>
+                  <span class="badge badge-accent" id="qSubcatBadge">หมวดข้อสอบ</span>
+                </div>
+                <button class="btn btn-outline" id="flagQuestionBtn" style="padding: 5px 11px; font-size: 0.85rem;">🚩 ปักธง</button>
+              </div>
+              <div class="q-stem" id="qStem"></div>
+              <div class="choices" id="qChoices"></div>
+              <div id="qExplanation" class="explanation-box hidden"></div>
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin-top: 18px;">
+                <div style="display: flex; gap: 8px;">
+                  <button class="btn btn-outline" id="prevQBtn">← ก่อนหน้า</button>
+                  <button class="btn btn-outline" id="nextQBtn">ถัดไป →</button>
+                </div>
+                <button class="btn btn-accent" id="submitExamBtn">✅ ส่งคำตอบ & บันทึกสถิติ</button>
+              </div>
+              <div class="q-nav-strip" id="qNavStrip"></div>
+            </div>
+          </div>
+
+          <div id="examResultBox" class="card hidden" style="margin-top: 14px; background: var(--surface-subtle);"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: STATS & MISTAKES -->
+      <section id="tab-stats" class="hidden">
+        <div class="grid-2" style="grid-template-columns: repeat(3, minmax(160px, 1fr)); margin-bottom: 14px;">
+          <div class="card" style="margin-bottom: 0; padding: 16px;">
+            <div class="muted">จำนวนครั้งที่ทำ</div>
+            <div class="stat-num" id="statAttemptsCount">0</div>
+          </div>
+          <div class="card" style="margin-bottom: 0; padding: 16px;">
+            <div class="muted">ความแม่นยำเฉลี่ย</div>
+            <div class="stat-num" id="statAvgAccuracy">0%</div>
+          </div>
+          <div class="card" style="margin-bottom: 0; padding: 16px;">
+            <div class="muted">ข้อที่เคยผิดสะสม</div>
+            <div class="stat-num" style="color: var(--danger);" id="statWrongCount">0</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">🎯 ทบทวนข้อที่เคยตอบผิด</h3>
+            </div>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+              <button class="btn btn-primary" id="practiceWrongBtn">🔁 ซ้อมข้อที่ผิด</button>
+              <button class="btn btn-outline" id="exportDataBtn">💾 ส่งออก JSON</button>
+              <button class="btn btn-soft-danger" id="resetStatsBtn">🗑️ ล้างสถิติ</button>
+            </div>
+          </div>
+          <div id="wrongQuestionsList"></div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title" style="margin-bottom: 10px;">🕒 ประวัติการทำข้อสอบ</h3>
+          <div style="overflow-x: auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th>วัน-เวลา</th>
+                  <th>ชุดข้อสอบ</th>
+                  <th>โหมด</th>
+                  <th>คะแนน</th>
+                  <th>เวลา</th>
+                </tr>
+              </thead>
+              <tbody id="historyTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: ADD / IMPORT -->
+      <section id="tab-manage" class="hidden">
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="card-title" style="margin-bottom: 12px;">✍️ เพิ่มข้อสอบใหม่</h3>
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+              <div>
+                <label class="muted">หมวดย่อย</label>
+                <select id="addSubcatSelect" style="width: 100%; margin-top: 4px;"></select>
+              </div>
+              <div>
+                <label class="muted">โจทย์คำถาม</label>
+                <textarea id="addStemInput" style="min-height: 80px;" placeholder="พิมพ์โจทย์คำถาม..."></textarea>
+              </div>
+              <div><input type="text" id="optA" placeholder="ตัวเลือก ก (จำเป็น)" /></div>
+              <div><input type="text" id="optB" placeholder="ตัวเลือก ข (จำเป็น)" /></div>
+              <div><input type="text" id="optC" placeholder="ตัวเลือก ค (จำเป็น)" /></div>
+              <div><input type="text" id="optD" placeholder="ตัวเลือก ง (จำเป็น)" /></div>
+              <div><input type="text" id="optE" placeholder="ตัวเลือก จ (ถ้ามี)" /></div>
+              <div class="grid-2">
+                <div>
+                  <label class="muted">เฉลย</label>
+                  <select id="addCorrectSelect" style="width: 100%; margin-top: 4px;">
+                    <option value="0">ก</option>
+                    <option value="1">ข</option>
+                    <option value="2">ค</option>
+                    <option value="3">ง</option>
+                    <option value="4">จ</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="muted">มาตรา / กฎหมายอ้างอิง</label>
+                  <input type="text" id="addRefInput" style="margin-top: 4px;" placeholder="เช่น มาตรา 40" />
+                </div>
+              </div>
+              <div>
+                <label class="muted">คำอธิบายเฉลย</label>
+                <textarea id="addExplainInput" style="min-height: 70px;" placeholder="อธิบายเหตุผลทางกฎหมาย..."></textarea>
+              </div>
+              <button class="btn btn-primary" id="saveSingleQuestionBtn">💾 บันทึกข้อสอบ</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title" style="margin-bottom: 10px;">📥 นำเข้า JSON / สำรองข้อมูล</h3>
+            <div style="margin-bottom: 10px;">
+              <label class="muted">หมวดย่อยปลายทาง</label>
+              <select id="bulkSubcatSelect" style="width: 100%; margin-top: 4px;"></select>
+            </div>
+            <textarea id="bulkJsonArea" placeholder='[
+  {
+    "stem": "ตัวอย่างโจทย์...",
+    "options": ["ก...", "ข...", "ค...", "ง...", "จ..."],
+    "answerIndex": 1,
+    "lawRef": "มาตรา ...",
+    "explanation": "คำอธิบาย..."
+  }
+]'></textarea>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px;">
+              <button class="btn btn-accent" id="importQuestionsJsonBtn">📥 นำเข้าโจทย์ JSON</button>
+              <button class="btn btn-outline" id="restoreFullJsonBtn">กู้คืนข้อมูล JSON</button>
+              <button class="btn btn-soft-danger" id="factoryResetBtn">รีเซ็ตข้อมูลกรมนี้</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const STORAGE_KEY = "RD_NITIKORN_EXAM_HUB_3AGENCIES_V1";
+    const LEGACY_KEYS = ["RD_NITIKORN_EXAM_HUB_REBUILT_V1", "RD_NITIKORN_EXAM_HUB_V2_SAFE", "RD_NITIKORN_EXAM_HUB_V1"];
+
+    const RD_DOMAINS = [
+      {
+        id: "tax-code",
+        badge: "หลักสูตรข้อ 1",
+        name: "ความรู้เบื้องต้นเกี่ยวกับประมวลรัษฎากร",
+        desc: "โครงสร้างการจัดเก็บภาษี ประมวลรัษฎากร และกฎหมายภาษีที่เกี่ยวข้อง",
+        subcategories: [
+          {
+            id: "pit",
+            name: "ภาษีเงินได้บุคคลธรรมดา",
+            desc: "เงินได้พึงประเมิน การยกเว้น ค่าใช้จ่าย ค่าลดหย่อน การคำนวณ การหักและการยื่นแบบ",
+            questions: [
+              {
+                id: "pit-1",
+                stem: "เงินได้ประเภทใดต่อไปนี้ \"ไม่จัดเป็น\" เงินได้พึงประเมินตามมาตรา ๔๐ แห่งประมวลรัษฎากร",
+                options: [
+                  "ก. เงินที่นายจ้างจ่ายชำระหนี้ใด ๆ ซึ่งลูกจ้างมีหน้าที่ต้องชำระ",
+                  "ข. เงินค่าภาษีอากรที่ผู้จ่ายเงินหรือผู้อื่นออกแทนให้สำหรับเงินได้ประเภทต่าง ๆ",
+                  "ค. เงินส่วนแบ่งของกำไรที่ได้จากการถือหรือครอบครองโทเคนดิจิทัล",
+                  "ง. เงินได้ที่ได้รับจากการขายข้าวอันเกิดจากกสิกรรมที่ชาวนาและครอบครัวทำเอง",
+                  "จ. เงินได้จากการโอนกรรมสิทธิ์หรือสิทธิครอบครองในอสังหาริมทรัพย์โดยไม่มีค่าตอบแทน"
+                ],
+                answerIndex: 3,
+                lawRef: "มาตรา ๔๐, มาตรา ๔๒ (๑๕)",
+                explanation: "ก, ข, ค และ จ ล้วนอยู่ในข่ายเงินได้พึงประเมินตามมาตรา ๔๐ ส่วนเงินได้ของชาวนาจากการขายข้าวที่ทำเองเป็นเงินได้ที่ได้รับยกเว้นตามมาตรา ๔๒ (๑๕)"
+              },
+              {
+                id: "pit-2",
+                stem: "บุคคลใดต่อไปนี้ถือว่าเป็น \"ผู้อยู่ในประเทศไทย\" ตามมาตรา ๔๑ วรรคสาม",
+                options: [
+                  "ก. ผู้ที่มีภูมิลำเนาอยู่ในประเทศไทยและเดินทางออกนอกประเทศตลอดทั้งปีภาษี",
+                  "ข. ผู้ที่อยู่ในประเทศไทยชั่วระยะเวลาหนึ่งหรือหลายระยะรวมกันถึงหนึ่งร้อยแปดสิบวันในปีภาษีใด",
+                  "ค. ผู้ที่ถือสัญชาติไทยโดยการเกิดและทำงานอยู่ในต่างประเทศตลอดทั้งปีภาษี",
+                  "ง. ผู้ที่มีทรัพย์สินอยู่ในประเทศไทยแต่ไม่เคยเดินทางเข้ามาในประเทศไทยเลย",
+                  "จ. ผู้ที่เดินทางเข้ามาในประเทศไทยรวมกันไม่เกินเก้าสิบวันในปีภาษีโดยไม่มีเงินได้พึงประเมิน"
+                ],
+                answerIndex: 1,
+                lawRef: "มาตรา ๔๑ วรรคสาม",
+                explanation: "ผู้ที่อยู่ในประเทศไทยชั่วระยะเวลาหนึ่งหรือหลายระยะรวมกันถึง ๑๘๐ วันในปีภาษีใด ให้ถือว่าเป็นผู้อยู่ในประเทศไทย"
+              },
+              {
+                id: "pit-3",
+                stem: "เงินได้พึงประเมินในข้อใด ได้รับยกเว้น ไม่ต้องรวมคำนวณเพื่อเสียภาษีเงินได้ตามมาตรา ๔๒",
+                options: [
+                  "ก. เงินเดือนและโบนัสจากการจ้างแรงงานในบริษัทเอกชน",
+                  "ข. ดอกเบี้ยเงินฝากออมทรัพย์ธนาคารในราชอาณาจักรรวมกันทั้งสิ้นไม่เกินหนึ่งหมื่นบาทตลอดปีภาษี",
+                  "ค. ค่าแห่งลิขสิทธิ์หรือค่าแห่งกู๊ดวิลล์ที่ได้รับจากการสร้างสรรค์ผลงาน",
+                  "ง. ผลประโยชน์ที่ได้จากการโอนหุ้นที่ตีราคาเป็นเงินได้เกินกว่าที่ลงทุน",
+                  "จ. เงินได้จากการรับเหมาที่ผู้รับเหมาต้องลงทุนด้วยการจัดหาสัมภาระในส่วนสำคัญ"
+                ],
+                answerIndex: 1,
+                lawRef: "มาตรา ๔๒ (๘) (ค)",
+                explanation: "ดอกเบี้ยเงินฝากธนาคารในราชอาณาจักรที่ต้องจ่ายคืนเมื่อทวงถามประเภทออมทรัพย์ รวมกันทั้งสิ้นไม่เกิน ๑๐,๐๐๐ บาทตลอดปีภาษี ได้รับยกเว้นไม่ต้องรวมคำนวณ"
+              },
+              {
+                id: "pit-4",
+                stem: "การหักค่าใช้จ่ายเป็นการเหมาสำหรับเงินได้พึงประเมินตามมาตรา ๔๐ (๑) และ (๒) ตามมาตรา ๔๒ ทวิ กำหนดไว้อย่างไร",
+                options: [
+                  "ก. หักได้ร้อยละ ๕๐ แต่รวมกันต้องไม่เกิน ๑๐๐,๐๐๐ บาท",
+                  "ข. หักได้ร้อยละ ๔๐ แต่รวมกันต้องไม่เกิน ๖๐,๐๐๐ บาท",
+                  "ค. หักได้ร้อยละ ๕๐ โดยไม่จำกัดจำนวนเงินสูงสุด",
+                  "ง. หักได้ตามค่าใช้จ่ายจริงที่พิสูจน์ได้เท่านั้น",
+                  "จ. หักได้ร้อยละ ๓๐ แต่รวมกันต้องไม่เกิน ๑๐๐,๐๐๐ บาท"
+                ],
+                answerIndex: 0,
+                lawRef: "มาตรา ๔๒ ทวิ วรรคหนึ่ง",
+                explanation: "เงินได้พึงประเมินตามมาตรา ๔๐ (๑) และ (๒) ยอมให้หักค่าใช้จ่ายเป็นการเหมาได้ร้อยละ ๕๐ แต่รวมกันต้องไม่เกิน ๑๐๐,๐๐๐ บาท"
+              },
+              {
+                id: "pit-5",
+                stem: "ตามมาตรา ๔๗ (๑) (ก) และ (ข) การหักลดหย่อนสำหรับผู้มีเงินได้ และสำหรับสามีหรือภริยาของผู้มีเงินได้ กำหนดไว้ฝ่ายละเท่าใด",
+                options: [
+                  "ก. ฝ่ายละ ๓๐,๐๐๐ บาท",
+                  "ข. ฝ่ายละ ๕๐,๐๐๐ บาท",
+                  "ค. ฝ่ายละ ๖๐,๐๐๐ บาท",
+                  "ง. ฝ่ายละ ๑๐๐,๐๐๐ บาท",
+                  "จ. ฝ่ายละ ๑๒๐,๐๐๐ บาท"
+                ],
+                answerIndex: 2,
+                lawRef: "มาตรา ๔๗ (๑) (ก), (ข)",
+                explanation: "กำหนดให้ลดหย่อนสำหรับผู้มีเงินได้ ๖๐,๐๐๐ บาท และสามีหรือภริยาของผู้มีเงินได้ ๖๐,๐๐๐ บาท"
+              },
+              {
+                id: "pit-6",
+                stem: "ในกรณีผู้มีเงินได้มีทั้งบุตรชอบด้วยกฎหมายและบุตรบุญธรรม ตามมาตรา ๔๗ (๑) (ค) การหักลดหย่อนสำหรับบุตรมีหลักเกณฑ์อย่างไร",
+                options: [
+                  "ก. นำบุตรบุญธรรมมาหักก่อน แล้วจึงนำบุตรชอบด้วยกฎหมายมาหัก",
+                  "ข. นำบุตรชอบด้วยกฎหมายทั้งหมดมาหักก่อน แล้วจึงนำบุตรบุญธรรมมาหัก แต่เมื่อรวมกันต้องไม่เกินสามคน (และหากมีบุตรชอบด้วยกฎหมายที่มีชีวิตอยู่ตั้งแต่สามคนขึ้นไปจะนำบุตรบุญธรรมมาหักไม่ได้)",
+                  "ค. สามารถหักลดหย่อนบุตรได้ไม่จำกัดจำนวนคน ตราบใดที่ยังศึกษาอยู่",
+                  "ง. หากบุตรมีเงินได้พึงประเมินในปีภาษีที่ล่วงมาแล้วตั้งแต่ ๓๐,๐๐๐ บาทขึ้นไป (ที่ไม่เข้าลักษณะตามมาตรา ๔๒) ก็ยังหักลดหย่อนได้ตามปกติ",
+                  "จ. การนับลำดับบุตรชอบด้วยกฎหมายตั้งแต่คนที่สองเป็นต้นไปที่เกิดในหรือหลังปี พ.ศ. ๒๕๖๑ ให้นับเฉพาะบุตรที่มีชีวิตอยู่เท่านั้น"
+                ],
+                answerIndex: 1,
+                lawRef: "มาตรา ๔๗ (๑) (ค)",
+                explanation: "ให้นำบุตรชอบด้วยกฎหมายทั้งหมดมาหักก่อน แล้วจึงนำบุตรบุญธรรมมาหัก โดยเมื่อรวมกับบุตรชอบด้วยกฎหมายแล้วต้องไม่เกิน ๓ คน (และถ้าบุตรชอบด้วยกฎหมายที่มีชีวิตอยู่ตั้งแต่ ๓ คนขึ้นไป จะหักบุตรบุญธรรมไม่ได้)"
+              },
+              {
+                id: "pit-7",
+                stem: "ตามมาตรา ๔๗ (๑) (ง) เบี้ยประกันภัยที่ผู้มีเงินได้จ่ายไปในปีภาษีสำหรับการประกันชีวิตของผู้มีเงินได้ จะหักลดหย่อนได้ตามจำนวนที่จ่ายจริงแต่ไม่เกินเท่าใด และกรมธรรม์ต้องมีกำหนดเวลาเท่าใดขึ้นไป",
+                options: [
+                  "ก. ไม่เกิน ๑๐,๐๐๐ บาท กรมธรรม์มีกำหนดเวลาตั้งแต่ห้าปีขึ้นไป",
+                  "ข. ไม่เกิน ๑๐,๐๐๐ บาท กรมธรรม์มีกำหนดเวลาตั้งแต่สิบปีขึ้นไป",
+                  "ค. ไม่เกิน ๓๐,๐๐๐ บาท กรมธรรม์มีกำหนดเวลาตั้งแต่สิบปีขึ้นไป",
+                  "ง. ไม่เกิน ๑๐๐,๐๐๐ บาท กรมธรรม์มีกำหนดเวลาตั้งแต่สิบห้าปีขึ้นไป",
+                  "จ. ไม่เกิน ๑๐,๐๐๐ บาท กรมธรรม์มีกำหนดเวลาตั้งแต่ยี่สิบปีขึ้นไป"
+                ],
+                answerIndex: 1,
+                lawRef: "มาตรา ๔๗ (๑) (ง)",
+                explanation: "หักลดหย่อนเบี้ยประกันชีวิตได้ตามที่จ่ายจริงแต่ไม่เกิน ๑๐,๐๐๐ บาท เฉพาะกรมธรรม์ที่มีกำหนดเวลาตั้งแต่ ๑๐ ปีขึ้นไป"
+              },
+              {
+                id: "pit-8",
+                stem: "ผู้มีเงินได้พึงประเมินตั้งแต่ ๑๒๐,๐๐๐ บาทขึ้นไป การคำนวณภาษีตามมาตรา ๔๘ (๒) กำหนดให้เสียไม่น้อยกว่าร้อยละเท่าใดของยอดเงินได้พึงประเมิน (โดยไม่รวมเงินได้ตามมาตรา ๔๐ (๑))",
+                options: [
+                  "ก. ร้อยละ ๐.๕",
+                  "ข. ร้อยละ ๑.๐",
+                  "ค. ร้อยละ ๕.๐",
+                  "ง. ร้อยละ ๑๐.๐",
+                  "จ. ร้อยละ ๑๕.๐"
+                ],
+                answerIndex: 0,
+                lawRef: "มาตรา ๔๘ (๒)",
+                explanation: "สำหรับผู้มีเงินได้พึงประเมินตั้งแต่ ๑๒๐,๐๐๐ บาทขึ้นไป การคำนวณภาษีตาม (๑) ให้เสียไม่น้อยกว่าร้อยละ ๐.๕ ของยอดเงินได้พึงประเมิน (ไม่รวมเงินได้ตามมาตรา ๔๐ (๑))"
+              },
+              {
+                id: "pit-9",
+                stem: "ตามมาตรา ๕๒ ผู้จ่ายเงินได้พึงประเมินตามมาตรา ๔๐ (๑) (๒) (๓) และ (๔) ที่มีหน้าที่หักภาษีตามมาตรา ๕๐ ต้องนำเงินภาษีที่ตนมีหน้าที่ต้องหักไปส่ง ณ ที่ว่าการอำเภอภายในกำหนดเวลาใดนับแต่วันที่จ่ายเงิน",
+                options: [
+                  "ก. ภายในสามวัน",
+                  "ข. ภายในเจ็ดวัน",
+                  "ค. ภายในสิบห้าวัน",
+                  "ง. ภายในสามสิบวัน",
+                  "จ. ภายในเดือนมีนาคมของปีถัดไป"
+                ],
+                answerIndex: 1,
+                lawRef: "มาตรา ๕๒ วรรคหนึ่ง",
+                explanation: "ผู้มีหน้าที่หักภาษีตามมาตรา ๕๐ (๑) (๒) (๓) และ (๔) ต้องนำเงินภาษีที่ต้องหักไปส่ง ณ ที่ว่าการอำเภอภายในเจ็ดวันนับแต่วันที่จ่ายเงิน"
+              },
+              {
+                id: "pit-10",
+                stem: "ตามมาตรา ๕๖ บุคคลที่ไม่มีสามีหรือภริยาและมีเงินได้พึงประเมินในปีภาษีที่ล่วงมาแล้วเฉพาะตามมาตรา ๔๐ (๑) ประเภทเดียว ต้องยื่นรายการภายในเดือนมีนาคมทุก ๆ ปี เมื่อมีเงินได้เกินเท่าใด",
+                options: [
+                  "ก. เกิน ๖๐,๐๐๐ บาท",
+                  "ข. เกิน ๑๐๐,๐๐๐ บาท",
+                  "ค. เกิน ๑๒๐,๐๐๐ บาท",
+                  "ง. เกิน ๒๒๐,๐๐๐ บาท",
+                  "จ. เกิน ๓๐๐,๐๐๐ บาท"
+                ],
+                answerIndex: 2,
+                lawRef: "มาตรา ๕๖ (๒)",
+                explanation: "บุคคลที่ไม่มีสามีหรือภริยาและมีเงินได้เฉพาะตามมาตรา ๔๐ (๑) ประเภทเดียวในปีภาษีที่ล่วงมาแล้วเกิน ๑๒๐,๐๐๐ บาท มีหน้าที่ต้องยื่นรายการ"
+              }
+            ]
+          },
+          { id: "cit", name: "ภาษีเงินได้นิติบุคคล", desc: "บริษัทหรือห้างหุ้นส่วนนิติบุคคล ฐานภาษี รายจ่ายต้องห้าม รอบระยะเวลาบัญชี", questions: [] },
+          { id: "sbt", name: "ภาษีธุรกิจเฉพาะ", desc: "กิจการที่อยู่ในบังคับภาษีธุรกิจเฉพาะ ฐานภาษี และอัตราภาษี", questions: [] },
+          { id: "vat", name: "ภาษีมูลค่าเพิ่ม", desc: "การจดทะเบียน VAT ภาษีซื้อ-ภาษีขาย ใบกำกับภาษี และการยื่นแบบ", questions: [] },
+          { id: "wht", name: "ภาษีหัก ณ ที่จ่าย", desc: "หน้าที่หัก นำส่ง และออกหนังสือรับรองการหักภาษี ณ ที่จ่าย", questions: [] },
+          { id: "stamp", name: "อากรแสตมป์", desc: "ตราสารที่ต้องปิดแสตมป์บริบูรณ์ การเสียอากรเป็นตัวเงิน และความรับผิด", questions: [] },
+          { id: "inheritance", name: "ภาษีการรับมรดก (พ.ร.บ. การรับมรดก พ.ศ. 2558)", desc: "ผู้มีหน้าที่เสียภาษี มูลค่ามรดกที่ต้องเสียภาษี การยกเว้น และกำหนดเวลา", questions: [] }
+        ]
+      },
+      {
+        id: "rd-org",
+        badge: "หลักสูตรข้อ 2",
+        name: "ความรู้เกี่ยวกับกรมสรรพากร",
+        desc: "วิสัยทัศน์ พันธกิจ โครงสร้างหน่วยงาน อำนาจหน้าที่ และภารกิจหลักของกรมสรรพากร",
+        subcategories: [
+          { id: "rd-vision-mission", name: "วิสัยทัศน์ พันธกิจ และค่านิยมองค์กร", desc: "ทิศทางยุทธศาสตร์ เป้าหมายการบริหารการจัดเก็บภาษี และวัฒนธรรมการทำงาน", questions: [] },
+          { id: "rd-structure-authority", name: "โครงสร้าง อำนาจหน้าที่ และภารกิจ", desc: "โครงสร้างส่วนกลางและส่วนภูมิภาค อำนาจหน้าที่ตามกฎหมาย และการแบ่งส่วนราชการ", questions: [] }
+        ]
+      },
+      {
+        id: "general-admin-law",
+        badge: "หลักสูตรข้อ 3",
+        name: "กฎหมายทั่วไปและกฎหมายที่ใช้ในการปฏิบัติราชการ",
+        desc: "กฎหมายวิธีปฏิบัติราชการทางปกครอง ความรับผิดทางละเมิดของเจ้าหน้าที่ กฎหมายแพ่งและพาณิชย์ และกฎหมายอาญา",
+        subcategories: [
+          { id: "admin-proc", name: "กฎหมายวิธีปฏิบัติราชการทางปกครอง (พ.ร.บ. วิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539)", desc: "คำสั่งทางปกครอง คณะกรรมการวินิจฉัยข้อพิพาท การอุทธรณ์ โต้แย้ง เพิกถอน และระยะเวลา", questions: [] },
+          { id: "official-tort", name: "กฎหมายความรับผิดทางละเมิดของเจ้าหน้าที่ (พ.ร.บ. ความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539)", desc: "ความรับผิดของเจ้าหน้าที่และหน่วยงานของรัฐ การใช้สิทธิไล่เบี้ย อายุความ และการชดใช้ค่าสินไหมทดแทน", questions: [] },
+          { id: "civil-commercial", name: "กฎหมายแพ่งและพาณิชย์", desc: "นิติกรรมสัญญา หนี้ ละเมิด ทรัพย์สิน และหลักทั่วไปที่ใช้ในการตรวจพิจารณาสัญญาหรือดำเนินคดี", questions: [] },
+          { id: "criminal-law", name: "กฎหมายอาญา", desc: "ความรับผิดทางอาญา เจ้าพนักงาน ความผิดเกี่ยวกับการปฏิบัติหน้าที่ราชการ และการแจ้งความร้องทุกข์", questions: [] }
+        ]
+      },
+      {
+        id: "env-econ-tech",
+        badge: "หลักสูตรข้อ 4",
+        name: "สภาพแวดล้อม ข่าวสารเศรษฐกิจ สังคม และเทคโนโลยีปัจจุบัน",
+        desc: "สถานการณ์เศรษฐกิจ สังคม ดิจิทัล เทคโนโลยีสารสนเทศ และการปรับตัวของภาครัฐ",
+        subcategories: [
+          { id: "econ-social-env", name: "สภาพแวดล้อม ข่าวสารเศรษฐกิจ และสังคม", desc: "ภาวะเศรษฐกิจ การค้า การเงิน นโยบายสาธารณะ และประเด็นทางสังคมที่เกี่ยวข้อง", questions: [] },
+          { id: "digital-tech", name: "เทคโนโลยีปัจจุบันและระบบดิจิทัล", desc: "เทคโนโลยีดิจิทัล ธุรกรรมทางอิเล็กทรอนิกส์ ความมั่นคงปลอดภัยไซเบอร์ และนวัตกรรมภาครัฐ", questions: [] }
+        ]
+      },
+      {
+        id: "info-privacy-law",
+        badge: "หลักสูตรข้อ 5",
+        name: "กฎหมายว่าด้วยการเปิดเผยข้อมูลและข้อมูลส่วนบุคคล",
+        desc: "พ.ร.บ. ข้อมูลข่าวสารของราชการ พ.ศ. 2540 และ พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562",
+        subcategories: [
+          { id: "official-info-act", name: "พ.ร.บ. ข้อมูลข่าวสารของราชการ พ.ศ. 2540", desc: "การเปิดเผยข้อมูลข่าวสาร ข้อมูลข่าวสารที่ไม่ต้องเปิดเผย คณะกรรมการข้อมูลข่าวสารของราชการ และการอุทธรณ์", questions: [] },
+          { id: "pdpa-2562", name: "พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562", desc: "ฐานการประมวลผลข้อมูลส่วนบุคคล สิทธิของเจ้าของข้อมูล มาตรการรักษาความปลอดภัย และการร้องเรียน", questions: [] }
+        ]
+      }
+    ];
+
+    const COURT_DOMAINS = [
+      {
+        id: "court-org-law",
+        badge: "กลุ่มที่ 1",
+        name: "กฎหมายเกี่ยวกับศาลยุติธรรมและองค์กรตุลาการ",
+        desc: "พระธรรมนูญศาลยุติธรรม พ.ร.บ. ระเบียบข้าราชการฝ่ายตุลาการศาลยุติธรรม และโครงสร้างสำนักงานศาลยุติธรรม",
+        subcategories: [
+          { id: "court-constitution-act", name: "พระธรรมนูญศาลยุติธรรม", desc: "เขตอำนาจศาลชั้นต้น ศาลอุทธรณ์ ศาลฎีกา องค์คณะผู้พิพากษา และการนั่งพิจารณา", questions: [] },
+          { id: "court-civil-law", name: "กฎหมายแพ่งและพาณิชย์ (นิติกรรม สัญญา ละเมิด)", desc: "หลักกฎหมายแพ่งที่ใช้ในการตรวจพิจารณาร่างสัญญาและให้คำปรึกษากฎหมาย", questions: [] }
+        ]
+      },
+      {
+        id: "court-proc-admin",
+        badge: "กลุ่มที่ 2",
+        name: "วิธีพิจารณาความและกฎหมายบริหารงานบุคคล/ปกครอง",
+        desc: "ป.วิ.พ. ป.วิ.อ. กฎหมายวิธีปฏิบัติราชการทางปกครอง และความรับผิดทางละเมิดของเจ้าหน้าที่",
+        subcategories: [
+          { id: "court-proc-code", name: "วิธีพิจารณาความแพ่งและวิธีพิจารณาความอาญา", desc: "การฟ้องคดี คู่ความ พยานหลักฐาน การอุทธรณ์ ฎีกา และหมายเรียก/คำสั่งศาล", questions: [] },
+          { id: "court-admin-tort", name: "วิธีปฏิบัติราชการทางปกครอง & ละเมิดเจ้าหน้าที่", desc: "คำสั่งทางปกครอง การอุทธรณ์โต้แย้ง ความรับผิดทางละเมิด และการไล่เบี้ย", questions: [] }
+        ]
+      }
+    ];
+
+    const AGO_DOMAINS = [
+      {
+        id: "ago-org-law",
+        badge: "กลุ่มที่ 1",
+        name: "กฎหมายเกี่ยวกับองค์กรอัยการและพนักงานอัยการ",
+        desc: "พ.ร.บ. องค์กรอัยการและพนักงานอัยการ พ.ร.บ. ระเบียบข้าราชการฝ่ายอัยการ และอำนาจหน้าที่ของสำนักงานอัยการสูงสุด",
+        subcategories: [
+          { id: "ago-act", name: "พ.ร.บ. องค์กรอัยการและพนักงานอัยการ", desc: "อำนาจหน้าที่ของพนักงานอัยการ การดำเนินคดีอาญา คดีแพ่ง และงานคุ้มครองสิทธิ", questions: [] },
+          { id: "ago-civil-penal", name: "ประมวลกฎหมายแพ่งและพาณิชย์ & ประมวลกฎหมายอาญา", desc: "หลักกฎหมายสารบัญญัติที่ใช้ในการพิจารณาสั่งคดี ตรวจร่างสัญญา และความเห็นทางกฎหมาย", questions: [] }
+        ]
+      },
+      {
+        id: "ago-proc-info",
+        badge: "กลุ่มที่ 2",
+        name: "วิธีพิจารณาความและกฎหมายข้อมูลข่าวสาร/คุ้มครองข้อมูล",
+        desc: "ป.วิ.อ. ป.วิ.พ. พ.ร.บ. ข้อมูลข่าวสารของราชการ และ พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล",
+        subcategories: [
+          { id: "ago-crim-proc", name: "ประมวลกฎหมายวิธีพิจารณาความอาญาและแพ่ง", desc: "การสอบสวน การสั่งคดี การฟ้องคดี การขอปล่อยชั่วคราว และการดำเนินคดีภาครัฐ", questions: [] },
+          { id: "ago-info-pdpa", name: "ข้อมูลข่าวสารของราชการ & คุ้มครองข้อมูลส่วนบุคคล", desc: "การเปิดเผยข้อมูลข่าวสาร การคุ้มครองข้อมูลส่วนบุคคล และมาตรการรักษาความลับ", questions: [] }
+        ]
+      }
+    ];
+
+    const AGENCIES_META = [
+      {
+        id: "rd",
+        emoji: "🧾",
+        shortBadge: "หน่วยงานที่ 1",
+        name: "กรมสรรพากร",
+        position: "ตำแหน่ง นิติกรปฏิบัติการ",
+        summary: "5 กลุ่มหลักสูตรภาค ข • มีข้อสอบเริ่มต้น 10 ข้อ",
+        domains: RD_DOMAINS,
+        announcement: {
+          title: "ประกาศรับสมัครสอบแข่งขันตำแหน่งนิติกรปฏิบัติการ กรมสรรพากร (7 ส.ค. 2569)",
+          closingDate: "2026-09-18",
+          closingDateText: "18 กันยายน 2569",
+          items: [
+            { label: "วันที่ออกประกาศ", val: "7 สิงหาคม 2569" },
+            { label: "วันปิดรับสมัคร", val: "18 กันยายน 2569" },
+            { label: "ตำแหน่งที่เปิดรับ", val: "นิติกรปฏิบัติการ (92 อัตรา)" },
+            { label: "หลักสูตรสอบ ภาค ข", val: "5 กลุ่มวิชา (200 คะแนน) • เกณฑ์ผ่าน 60%" }
+          ],
+          defaultSummaryText: [
+            "สรุปข้อมูลอ้างอิง — ประกาศรับสมัครสอบแข่งขันเพื่อบรรจุและแต่งตั้งบุคคลเข้ารับราชการ ตำแหน่งนิติกรปฏิบัติการ กรมสรรพากร",
+            "• วันที่ออกประกาศ: 7 สิงหาคม 2569",
+            "• วันปิดรับสมัคร: 18 กันยายน 2569",
+            "• วุฒิการศึกษา: ปริญญาตรีสาขาวิชานิติศาสตร์",
+            "• ขอบเขตหลักสูตรสอบ ภาค ข: ประมวลรัษฎากร, ความรู้เกี่ยวกับกรมสรรพากร, กฎหมายทั่วไปและกฎหมายที่ใช้ในการปฏิบัติราชการ, สภาพแวดล้อม ข่าวสารเศรษฐกิจ สังคม และเทคโนโลยีปัจจุบัน, และกฎหมายว่าด้วยการเปิดเผยข้อมูลและข้อมูลส่วนบุคคล",
+            "หมายเหตุ: หากต้องการเปิดดูไฟล์ PDF/เอกสารต้นฉบับฉบับเต็ม สามารถกดปุ่ม 'อัปโหลดไฟล์ประกาศ' เพื่อแนบไฟล์เก็บไว้ในเบราว์เซอร์และเปิดอ่าน/ดาวน์โหลดได้ทันที"
+          ].join("\n"),
+          notes: [
+            "นับระยะเวลาอัตโนมัติตั้งแต่วันปิดรับสมัคร (18 กันยายน 2569) จนถึงวันที่ปัจจุบันของระบบ",
+            "สามารถแนบไฟล์ประกาศ (PDF / รูปภาพ / ข้อความ) ลงในหน่วยงานเพื่อกดเปิด-ปิดอ่านในหน้าเว็บ และกดดาวน์โหลดเก็บไว้ได้"
+          ]
+        },
+        moreDetails: [
+          "ตำแหน่งนิติกรปฏิบัติการ วุฒิปริญญาตรีสาขาวิชานิติศาสตร์",
+          "หลักสูตรภาค ข: ประมวลรัษฎากร, ความรู้เกี่ยวกับกรมสรรพากร, กฎหมายทั่วไปและกฎหมายปฏิบัติราชการ, เศรษฐกิจ-สังคม-เทคโนโลยี และข้อมูลข่าวสาร/PDPA",
+          "มีข้อสอบพร้อมทำในหมวดภาษีเงินได้บุคคลธรรมดา (10 ข้อ) และสามารถเพิ่ม/นำเข้าข้อสอบในหมวดอื่นได้"
+        ]
+      },
+      {
+        id: "court",
+        emoji: "⚖️",
+        shortBadge: "หน่วยงานที่ 2",
+        name: "สำนักงานศาลยุติธรรม",
+        position: "ตำแหน่ง นิติกรปฏิบัติการ",
+        summary: "กฎหมายศาลยุติธรรม • กฎหมายแพ่ง • วิธีพิจารณาความ • กฎหมายปฏิบัติราชการ",
+        domains: COURT_DOMAINS,
+        moreDetails: [
+          "ตำแหน่งนิติกรปฏิบัติการ ของสำนักงานศาลยุติธรรม",
+          "ครอบคลุมพระธรรมนูญศาลยุติธรรม กฎหมายแพ่งและพาณิชย์ วิธีพิจารณาความ และวิธีปฏิบัติราชการทางปกครอง/ละเมิดเจ้าหน้าที่",
+          "เพิ่มหรือนำเข้าข้อสอบแยกหมวดได้ทันทีในแท็บ 4"
+        ]
+      },
+      {
+        id: "ago",
+        emoji: "🛡️",
+        shortBadge: "หน่วยงานที่ 3",
+        name: "สำนักงานอัยการสูงสุด",
+        position: "ตำแหน่ง นิติกรปฏิบัติการ",
+        summary: "องค์กรอัยการ • กฎหมายแพ่ง/อาญา • วิธีพิจารณาความ • ข้อมูลข่าวสาร/PDPA",
+        domains: AGO_DOMAINS,
+        moreDetails: [
+          "ตำแหน่งนิติกรปฏิบัติการ ของสำนักงานอัยการสูงสุด",
+          "ครอบคลุม พ.ร.บ. องค์กรอัยการและพนักงานอัยการ กฎหมายสารบัญญัติ วิธีพิจารณาความ และข้อมูลข่าวสาร/PDPA",
+          "รองรับโหมดฝึกทำเฉลยทันที โหมดจำลองสอบ จับเวลา สถิติ และซ้อมเฉพาะข้อที่ผิด"
+        ]
+      }
+    ];
+
+    function flattenDomains(domains) {
+      const list = [];
+      domains.forEach(d => d.subcategories.forEach(sc => list.push(sc)));
+      return list;
+    }
+
+    function makeEmptyAgencyState(agencyId) {
+      const meta = AGENCIES_META.find(a => a.id === agencyId) || AGENCIES_META[0];
+      return {
+        subcategories: JSON.parse(JSON.stringify(flattenDomains(meta.domains))),
+        history: [],
+        wrongPool: {},
+        noticeFile: null
+      };
+    }
+
+    function defaultRootState() {
+      return {
+        activeAgencyId: null,
+        moreExpandedByAgency: { rd: false, court: false, ago: false },
+        agencies: {
+          rd: makeEmptyAgencyState("rd"),
+          court: makeEmptyAgencyState("court"),
+          ago: makeEmptyAgencyState("ago")
+        }
+      };
+    }
+
+    function loadRootState() {
+      // Clean starter state for sharing with friends; keeps full question bank & features
+      const base = defaultRootState();
+      return base;
+    }
+
+    function _unused_loadRootState() {
+      const base = defaultRootState();
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          ["rd", "court", "ago"].forEach(aid => {
+            const defSubcats = makeEmptyAgencyState(aid).subcategories;
+            const savedAg = (parsed.agencies && parsed.agencies[aid]) || {};
+            const mergedSubcats = defSubcats.map(def => {
+              const found = (savedAg.subcategories || []).find(s => s.id === def.id);
+              const foundQs = found && Array.isArray(found.questions) ? found.questions : [];
+              return { ...def, questions: foundQs.length > 0 ? foundQs : def.questions };
+            });
+            base.agencies[aid] = {
+              subcategories: mergedSubcats,
+              history: Array.isArray(savedAg.history) ? savedAg.history : [],
+              wrongPool: savedAg.wrongPool && typeof savedAg.wrongPool === "object" ? savedAg.wrongPool : {},
+              noticeFile: savedAg.noticeFile && typeof savedAg.noticeFile === "object" ? savedAg.noticeFile : null
+            };
+          });
+          if (parsed.moreExpandedByAgency && typeof parsed.moreExpandedByAgency === "object") {
+            base.moreExpandedByAgency = { ...base.moreExpandedByAgency, ...parsed.moreExpandedByAgency };
+          }
+          if (parsed.activeAgencyId && base.agencies[parsed.activeAgencyId]) {
+            base.activeAgencyId = parsed.activeAgencyId;
+          }
+          return base;
+        }
+
+        for (const lk of LEGACY_KEYS) {
+          const legRaw = localStorage.getItem(lk);
+          if (legRaw) {
+            const leg = JSON.parse(legRaw);
+            const defSubcats = makeEmptyAgencyState("rd").subcategories;
+            base.agencies.rd.subcategories = defSubcats.map(def => {
+              const found = (leg.subcategories || []).find(s => s.id === def.id);
+              const foundQs = found && Array.isArray(found.questions) ? found.questions : [];
+              return { ...def, questions: foundQs.length > 0 ? foundQs : def.questions };
+            });
+            base.agencies.rd.history = Array.isArray(leg.history) ? leg.history : [];
+            base.agencies.rd.wrongPool = leg.wrongPool && typeof leg.wrongPool === "object" ? leg.wrongPool : {};
+            break;
+          }
+        }
+        return base;
+      } catch (e) {
+        return base;
+      }
+    }
+
+    let rootState = loadRootState();
+    let noticeExpanded = false;
+    let noticeDocOpen = false;
+
+    function computeDaysAfterClosing(isoDateStr) {
+      if (!isoDateStr) return null;
+      const parts = isoDateStr.split("-").map(Number);
+      if (parts.length !== 3 || parts.some(isNaN)) return null;
+      const closingUtc = Date.UTC(parts[0], parts[1] - 1, parts[2]);
+      const now = new Date();
+      const todayUtc = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+      const diffDays = Math.floor((todayUtc - closingUtc) / 86400000);
+      return diffDays;
+    }
+
+    function formatElapsedBreakdown(isoDateStr) {
+      const days = computeDaysAfterClosing(isoDateStr);
+      if (days === null) return null;
+      if (days < 0) {
+        return {
+          badge: `เหลืออีก ${Math.abs(days)} วันก่อนปิดรับสมัคร`,
+          text: `ยังไม่ถึงวันปิดรับสมัคร (อีก ${Math.abs(days)} วัน)`
+        };
+      }
+      if (days === 0) {
+        return {
+          badge: "ปิดรับสมัครวันนี้",
+          text: "ปิดรับสมัครวันนี้ (0 วัน)"
+        };
+      }
+      const monthsApprox = Math.floor(days / 30);
+      const remDays = days % 30;
+      const detail = monthsApprox > 0
+        ? `ผ่านพ้นวันปิดรับสมัครมาแล้ว ${days} วัน (ประมาณ ${monthsApprox} เดือน ${remDays} วัน)`
+        : `ผ่านพ้นวันปิดรับสมัครมาแล้ว ${days} วัน`;
+      return {
+        badge: `หลังปิดรับสมัคร ${days} วัน`,
+        text: detail
+      };
+    }
+
+    window.triggerNoticeFileUpload = function() {
+      const inp = document.getElementById("noticeFileInput");
+      if (inp) inp.click();
+    };
+
+    window.handleNoticeFileSelected = function(event) {
+      const file = event.target && event.target.files && event.target.files[0];
+      const agData = getCurrentAgencyData();
+      if (!file || !agData) return;
+
+      if (file.size > 6 * 1024 * 1024) {
+        showToast("ไฟล์ใหญ่เกิน 6 MB ครับ กรุณาเลือกไฟล์ขนาดเล็กลง");
+        event.target.value = "";
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = function() {
+        agData.noticeFile = {
+          name: file.name,
+          type: file.type || "application/octet-stream",
+          size: file.size,
+          dataUrl: reader.result,
+          uploadedAt: new Date().toLocaleString("th-TH")
+        };
+        noticeDocOpen = true;
+        saveRootState();
+        renderAgencyHub();
+        showToast(`แนบไฟล์ "${file.name}" เรียบร้อยแล้ว`);
+      };
+      reader.readAsDataURL(file);
+      event.target.value = "";
+    };
+
+    window.toggleNoticeDocViewer = function() {
+      noticeDocOpen = !noticeDocOpen;
+      renderAgencyHub();
+    };
+
+    window.downloadNoticeFile = function() {
+      const meta = getCurrentAgencyMeta();
+      const agData = getCurrentAgencyData();
+      if (!meta || !agData) return;
+
+      if (agData.noticeFile && agData.noticeFile.dataUrl) {
+        const a = document.createElement("a");
+        a.href = agData.noticeFile.dataUrl;
+        a.download = agData.noticeFile.name || `notice-${meta.id}.pdf`;
+        a.click();
+        showToast(`ดาวน์โหลด "${agData.noticeFile.name}" แล้ว`);
+        return;
+      }
+
+      const fallbackText = (meta.announcement && meta.announcement.defaultSummaryText)
+        ? meta.announcement.defaultSummaryText
+        : `${meta.name} — ${meta.position}`;
+      const blob = new Blob([fallbackText], { type: "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `notice-summary-${meta.id}.txt`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("ดาวน์โหลดสรุปประกาศแล้ว");
+    };
+
+    window.removeNoticeFile = function() {
+      const agData = getCurrentAgencyData();
+      if (!agData || !agData.noticeFile) return;
+      agData.noticeFile = null;
+      noticeDocOpen = false;
+      saveRootState();
+      renderAgencyHub();
+      showToast("นำไฟล์ประกาศที่แนบออกแล้ว");
+    };
+    let readyFilterMode = "READY"; // "READY" | "ALL"
+    let selectedDomainFilter = "ALL";
+    let domainFilterVisible = false;
+    let session = null;
+    let timerInterval = null;
+
+    function saveRootState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(rootState));
+      renderHeaderSummary();
+    }
+
+    function getCurrentAgencyMeta() {
+      return AGENCIES_META.find(a => a.id === rootState.activeAgencyId) || null;
+    }
+
+    function getCurrentAgencyData() {
+      if (!rootState.activeAgencyId) return null;
+      return rootState.agencies[rootState.activeAgencyId];
+    }
+
+    function getAgencyQuestions(agencyId) {
+      const ag = rootState.agencies[agencyId];
+      if (!ag) return [];
+      const out = [];
+      ag.subcategories.forEach(sc => {
+        sc.questions.forEach(q => out.push({ ...q, subcatId: sc.id, subcatName: sc.name }));
+      });
+      return out;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.add("hidden"), 2400);
+    }
+
+    function renderHeaderSummary() {
+      const el = document.getElementById("headerStatsSummary");
+      const meta = getCurrentAgencyMeta();
+      if (!meta) {
+        const allCount = ["rd", "court", "ago"].reduce((sum, id) => sum + getAgencyQuestions(id).length, 0);
+        el.textContent = `3 หน่วยงาน • รวม ${allCount} ข้อ`;
+        return;
+      }
+      const agData = getCurrentAgencyData();
+      const qCount = getAgencyQuestions(meta.id).length;
+      el.textContent = `${qCount} ข้อ • ทำแล้ว ${agData.history.length} ครั้ง`;
+    }
+
+    function renderAgenciesLanding() {
+      const grid = document.getElementById("agencyCardsGrid");
+      grid.innerHTML = AGENCIES_META.map(meta => {
+        const qCount = getAgencyQuestions(meta.id).length;
+        const isMoreOpen = !!rootState.moreExpandedByAgency[meta.id];
+        return `
+          <div class="agency-card">
+            <div>
+              <div style="display:flex; justify-content:space-between; gap:8px; align-items:center; margin-bottom:8px;">
+                <span class="badge badge-accent">${meta.shortBadge}</span>
+                <span class="badge ${qCount > 0 ? "badge-success" : "badge-warn"}">${qCount} ข้อ</span>
+              </div>
+              <h3 style="margin:0 0 2px; font-size:1.1rem; font-weight:700;">${meta.emoji} ${meta.name}</h3>
+              <div style="font-weight:600; color:var(--primary); font-size:0.9rem; margin-bottom:6px;">${meta.position}</div>
+              <div class="muted">${meta.summary}</div>
+
+              <div class="more-panel ${isMoreOpen ? "" : "hidden"}">
+                <ul class="info-list">${meta.moreDetails.map(d => `<li>${d}</li>`).join("")}</ul>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-primary" style="flex:1; justify-content:center;" onclick="selectAgency('${meta.id}')">📚 เข้าคลังข้อสอบ</button>
+              <button class="btn btn-outline" onclick="toggleAgencyCardMore('${meta.id}')">${isMoreOpen ? "🔼 ซ่อน" : "ℹ️ เพิ่มเติม"}</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    window.toggleAgencyCardMore = function(agencyId) {
+      rootState.moreExpandedByAgency[agencyId] = !rootState.moreExpandedByAgency[agencyId];
+      saveRootState();
+      renderAgenciesLanding();
+    };
+
+    window.selectAgency = function(agencyId) {
+      rootState.activeAgencyId = agencyId;
+      noticeExpanded = false;
+      noticeDocOpen = false;
+      readyFilterMode = "READY";
+      selectedDomainFilter = "ALL";
+      domainFilterVisible = false;
+      session = null;
+      clearInterval(timerInterval);
+      document.getElementById("examArena").classList.add("hidden");
+      document.getElementById("examSetupBar").classList.remove("hidden");
+      document.getElementById("examResultBox").classList.add("hidden");
+      saveRootState();
+      syncViewScreens();
+      switchAgencyTab("hub");
+    };
+
+    document.getElementById("backToAgenciesBtn").addEventListener("click", () => {
+      rootState.activeAgencyId = null;
+      session = null;
+      clearInterval(timerInterval);
+      saveRootState();
+      syncViewScreens();
+    });
+
+    function syncViewScreens() {
+      const meta = getCurrentAgencyMeta();
+      const agenciesSec = document.getElementById("screen-agencies");
+      const workspaceSec = document.getElementById("screen-agency-workspace");
+      const backBtn = document.getElementById("backToAgenciesBtn");
+      const navTabs = document.getElementById("mainNavTabs");
+
+      if (!meta) {
+        document.getElementById("topTitleText").textContent = "เลือกหน่วยงานเพื่อเข้าคลังข้อสอบ";
+        document.getElementById("topSubtitleText").textContent = "กรมสรรพากร • สำนักงานศาลยุติธรรม • สำนักงานอัยการสูงสุด";
+        agenciesSec.classList.remove("hidden");
+        workspaceSec.classList.add("hidden");
+        backBtn.classList.add("hidden");
+        navTabs.classList.add("hidden");
+        renderAgenciesLanding();
+        renderHeaderSummary();
+        return;
+      }
+
+      document.getElementById("topTitleText").textContent = `${meta.emoji} ${meta.name}`;
+      document.getElementById("topSubtitleText").textContent = `${meta.position} • ภาค ข`;
+      agenciesSec.classList.add("hidden");
+      workspaceSec.classList.remove("hidden");
+      backBtn.classList.remove("hidden");
+      navTabs.classList.remove("hidden");
+
+      renderAgencyHub();
+      populateSubcatSelects();
+      renderHeaderSummary();
+    }
+
+    function renderAgencyHub() {
+      const meta = getCurrentAgencyMeta();
+      const agData = getCurrentAgencyData();
+      if (!meta || !agData) return;
+
+      document.getElementById("activeAgencyBadge").textContent = meta.shortBadge;
+      document.getElementById("activeAgencyTitle").textContent = `${meta.emoji} ${meta.name} — ${meta.position}`;
+
+      const noticeBtn = document.getElementById("toggleNoticeBtn");
+      const noticePanel = document.getElementById("agencyNoticePanel");
+      noticeBtn.textContent = noticeExpanded ? "🔼 ซ่อนประกาศ" : "📜 ประกาศรับสมัคร";
+      noticePanel.classList.toggle("hidden", !noticeExpanded);
+      if (noticeExpanded) {
+        const ann = meta.announcement || {
+          title: `ข้อมูลหลักสูตรสอบภาค ข — ${meta.name}`,
+          items: [
+            { label: "ตำแหน่ง", val: meta.position },
+            { label: "จำนวนกลุ่มวิชา", val: `${meta.domains.length} กลุ่มหลักสูตร` },
+            { label: "จำนวนหมวดย่อย", val: `${agData.subcategories.length} หมวด` },
+            { label: "สถานะคลังโจทย์", val: `${getAgencyQuestions(meta.id).length} ข้อ` }
+          ],
+          defaultSummaryText: `ข้อมูลหลักสูตรสอบภาค ข — ${meta.name}\nตำแหน่ง: ${meta.position}`,
+          notes: ["ใช้สำหรับตรวจสอบขอบเขตหมวดวิชาและเพิ่มโจทย์แยกหมวดได้ในแท็บ 4"]
+        };
+
+        const elapsed = formatElapsedBreakdown(ann.closingDate);
+        const gridItems = ann.items.slice();
+        if (elapsed) {
+          gridItems.push({
+            label: "นับหลังปิดรับสมัครถึงวันนี้",
+            val: elapsed.text
+          });
+        }
+
+        const attached = agData.noticeFile;
+        const fileStatusLabel = attached
+          ? `📎 ไฟล์แนบ: ${attached.name}`
+          : "📄 ยังไม่ได้แนบไฟล์ต้นฉบับ (แสดงสรุปอ้างอิง)";
+
+        let docViewerHtml = "";
+        if (noticeDocOpen) {
+          if (attached && attached.dataUrl) {
+            const isPdf = (attached.type || "").includes("pdf") || (attached.name || "").toLowerCase().endsWith(".pdf");
+            const isImg = (attached.type || "").startsWith("image/");
+            if (isPdf) {
+              docViewerHtml = `
+                <div class="notice-doc-frame">
+                  <div class="notice-doc-toolbar">
+                    <span>📄 ${attached.name}</span>
+                    <button class="btn btn-outline" style="padding:4px 9px; font-size:0.8rem;" onclick="toggleNoticeDocViewer()">ปิดหน้าต่างไฟล์</button>
+                  </div>
+                  <iframe class="notice-doc-embed" src="${attached.dataUrl}" title="${attached.name}"></iframe>
+                </div>
+              `;
+            } else if (isImg) {
+              docViewerHtml = `
+                <div class="notice-doc-frame">
+                  <div class="notice-doc-toolbar">
+                    <span>🖼️ ${attached.name}</span>
+                    <button class="btn btn-outline" style="padding:4px 9px; font-size:0.8rem;" onclick="toggleNoticeDocViewer()">ปิดหน้าต่างไฟล์</button>
+                  </div>
+                  <div style="padding:14px; text-align:center;">
+                    <img src="${attached.dataUrl}" alt="${attached.name}" style="max-width:100%; max-height:460px; border-radius:8px;" />
+                  </div>
+                </div>
+              `;
+            } else {
+              docViewerHtml = `
+                <div class="notice-doc-frame">
+                  <div class="notice-doc-toolbar">
+                    <span>📎 ${attached.name} (${Math.round((attached.size || 0) / 1024)} KB)</span>
+                    <button class="btn btn-outline" style="padding:4px 9px; font-size:0.8rem;" onclick="toggleNoticeDocViewer()">ปิดหน้าต่างไฟล์</button>
+                  </div>
+                  <div class="notice-text-preview">แนบไฟล์ "${attached.name}" เรียบร้อยแล้ว สามารถกดปุ่ม "ดาวน์โหลดไฟล์" เพื่อเปิดอ่านในเครื่องได้ครับ</div>
+                </div>
+              `;
+            }
+          } else {
+            docViewerHtml = `
+              <div class="notice-doc-frame">
+                <div class="notice-doc-toolbar">
+                  <span>📜 สรุปเนื้อหาประกาศรับสมัคร (อ้างอิงในระบบ)</span>
+                  <button class="btn btn-outline" style="padding:4px 9px; font-size:0.8rem;" onclick="toggleNoticeDocViewer()">ซ่อนเนื้อหา</button>
+                </div>
+                <div class="notice-text-preview">${ann.defaultSummaryText || ""}</div>
+              </div>
+            `;
+          }
+        }
+
+        noticePanel.innerHTML = `
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+            <strong style="font-size:0.98rem; color:var(--primary);">📜 ${ann.title}</strong>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              ${elapsed ? `<span class="badge badge-accent">${elapsed.badge}</span>` : ""}
+              <span class="badge badge-primary">${fileStatusLabel}</span>
+            </div>
+          </div>
+          <div class="notice-grid">
+            ${gridItems.map(it => `
+              <div class="notice-cell">
+                <div class="notice-cell-label">${it.label}</div>
+                <div class="notice-cell-val">${it.val}</div>
+              </div>
+            `).join("")}
+          </div>
+          <div class="notice-actions">
+            <input type="file" id="noticeFileInput" accept=".pdf,.png,.jpg,.jpeg,.webp,.txt" class="hidden" onchange="handleNoticeFileSelected(event)" />
+            <button class="btn btn-primary" style="padding:6px 12px; font-size:0.84rem;" onclick="triggerNoticeFileUpload()">📤 อัปโหลดไฟล์ประกาศ</button>
+            <button class="btn btn-outline" style="padding:6px 12px; font-size:0.84rem;" onclick="toggleNoticeDocViewer()">${noticeDocOpen ? "🔼 ปิดมุมมองประกาศ" : "👁️ เปิด/ปิดดูประกาศ"}</button>
+            <button class="btn btn-outline" style="padding:6px 12px; font-size:0.84rem;" onclick="downloadNoticeFile()">⬇️ ดาวน์โหลดไฟล์</button>
+            ${attached ? `<button class="btn btn-soft-danger" style="padding:6px 12px; font-size:0.84rem;" onclick="removeNoticeFile()">🗑️ ลบไฟล์แนบ</button>` : ""}
+          </div>
+          ${docViewerHtml}
+          <ul class="info-list" style="margin-top:10px;">
+            ${ann.notes.map(n => `<li>${n}</li>`).join("")}
+          </ul>
+        `;
+      }
+
+      const moreBtn = document.getElementById("toggleAgencyMoreBtn");
+      const morePanel = document.getElementById("agencyMorePanel");
+      const isOpen = !!rootState.moreExpandedByAgency[meta.id];
+      moreBtn.textContent = isOpen ? "🔼 ซ่อนรายละเอียด" : "ℹ️ รายละเอียด";
+      morePanel.classList.toggle("hidden", !isOpen);
+      morePanel.innerHTML = `<ul class="info-list">${meta.moreDetails.map(d => `<li>${d}</li>`).join("")}</ul>`;
+
+      const totalQ = getAgencyQuestions(meta.id).length;
+      const readyCount = agData.subcategories.filter(s => s.questions.length > 0).length;
+      document.getElementById("agencyTotalBadge").textContent =
+        `พร้อมทำ ${readyCount} / ${agData.subcategories.length} หมวด • รวม ${totalQ} ข้อ`;
+
+      document.getElementById("filterReadyBtn").className =
+        `btn ${readyFilterMode === "READY" ? "btn-primary" : "btn-outline"}`;
+      document.getElementById("filterReadyBtn").style.cssText = "padding:6px 11px; font-size:0.84rem;";
+
+      document.getElementById("filterAllSubBtn").className =
+        `btn ${readyFilterMode === "ALL" ? "btn-primary" : "btn-outline"}`;
+      document.getElementById("filterAllSubBtn").style.cssText = "padding:6px 11px; font-size:0.84rem;";
+
+      const filterBar = document.getElementById("domainFilterBar");
+      filterBar.classList.toggle("hidden", !domainFilterVisible);
+      if (domainFilterVisible) {
+        const allBtn = `<button class="btn ${selectedDomainFilter === "ALL" ? "btn-primary" : "btn-outline"}" style="padding:5px 10px; font-size:0.82rem;" onclick="setDomainFilter('ALL')">ทุกกลุ่ม</button>`;
+        const dBtns = meta.domains.map(d => {
+          const active = selectedDomainFilter === d.id;
+          return `<button class="btn ${active ? "btn-primary" : "btn-outline"}" style="padding:5px 10px; font-size:0.82rem;" onclick="setDomainFilter('${d.id}')">${d.badge}: ${d.name}</button>`;
+        }).join("");
+        filterBar.innerHTML = allBtn + dBtns;
+      }
+
+      const domainsToShow = selectedDomainFilter === "ALL"
+        ? meta.domains
+        : meta.domains.filter(d => d.id === selectedDomainFilter);
+
+      let htmlBlocks = "";
+      domainsToShow.forEach(domain => {
+        const items = domain.subcategories
+          .map(dSc => agData.subcategories.find(s => s.id === dSc.id) || dSc)
+          .filter(sc => readyFilterMode === "ALL" || sc.questions.length > 0);
+
+        if (items.length === 0) return;
+
+        const cards = items.map(sc => {
+          const count = sc.questions.length;
+          const badge = count > 0
+            ? `<span class="badge badge-success">${count} ข้อ</span>`
+            : `<span class="badge badge-warn">0 ข้อ</span>`;
+          const actionBtn = count > 0
+            ? `<button class="btn btn-primary" style="padding:7px 12px; font-size:0.86rem;" onclick="quickStartSubcat('${sc.id}')">เริ่มทำ</button>`
+            : `<button class="btn btn-outline" style="padding:7px 12px; font-size:0.86rem;" onclick="jumpAddToSubcat('${sc.id}')">+ เพิ่ม</button>`;
+
+          return `
+            <div class="sub-item ${count > 0 ? "has-questions" : ""}">
+              <div style="min-width:0;">
+                <div class="sub-item-title">${sc.name}</div>
+                <div class="sub-item-meta">${badge}</div>
+              </div>
+              <div style="flex-shrink:0;">${actionBtn}</div>
+            </div>
+          `;
+        }).join("");
+
+        htmlBlocks += `
+          <div style="margin-bottom: 18px;">
+            <div style="display:flex; align-items:center; gap:8px; margin-bottom:10px;">
+              <span class="badge badge-primary">${domain.badge}</span>
+              <strong style="font-size:0.98rem;">${domain.name}</strong>
+            </div>
+            <div class="subcat-list">${cards}</div>
+          </div>
+        `;
+      });
+
+      if (!htmlBlocks) {
+        htmlBlocks = `
+          <div style="padding:20px; text-align:center; background:var(--surface-subtle); border-radius:12px; border:1px solid var(--border);">
+            <div class="muted" style="margin-bottom:10px;">ยังไม่มีหมวดที่พร้อมทำโจทย์ในตัวกรองนี้</div>
+            <button class="btn btn-outline" onclick="setReadyFilter('ALL')">ดูหมวดทั้งหมดเพื่อเพิ่มโจทย์</button>
+          </div>
+        `;
+      }
+
+      document.getElementById("subcategoriesGrid").innerHTML = htmlBlocks;
+    }
+
+    window.setReadyFilter = function(mode) {
+      readyFilterMode = mode;
+      renderAgencyHub();
+    };
+
+    window.toggleDomainFilterBar = function() {
+      domainFilterVisible = !domainFilterVisible;
+      renderAgencyHub();
+    };
+
+    window.setDomainFilter = function(domainId) {
+      selectedDomainFilter = domainId;
+      renderAgencyHub();
+    };
+
+    document.getElementById("toggleNoticeBtn").addEventListener("click", () => {
+      noticeExpanded = !noticeExpanded;
+      renderAgencyHub();
+    });
+
+    document.getElementById("toggleAgencyMoreBtn").addEventListener("click", () => {
+      const meta = getCurrentAgencyMeta();
+      if (!meta) return;
+      rootState.moreExpandedByAgency[meta.id] = !rootState.moreExpandedByAgency[meta.id];
+      saveRootState();
+      renderAgencyHub();
+    });
+
+    function switchAgencyTab(tabName) {
+      document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
+      ["hub", "exam", "stats", "manage"].forEach(t => {
+        document.getElementById("tab-" + t).classList.toggle("hidden", t !== tabName);
+      });
+      if (tabName === "hub") renderAgencyHub();
+      if (tabName === "stats") renderStatsTab();
+      if (tabName === "manage" || tabName === "exam") populateSubcatSelects();
+    }
+
+    document.querySelectorAll(".nav-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchAgencyTab(btn.dataset.tab));
+    });
+
+    function populateSubcatSelects() {
+      const meta = getCurrentAgencyMeta();
+      const agData = getCurrentAgencyData();
+      if (!meta || !agData) return;
+
+      const examSel = document.getElementById("examSubcatSelect");
+      const addSel = document.getElementById("addSubcatSelect");
+      const bulkSel = document.getElementById("bulkSubcatSelect");
+
+      const opts = agData.subcategories.map(sc => `<option value="${sc.id}">${sc.name} (${sc.questions.length})</option>`).join("");
+      examSel.innerHTML = `<option value="ALL_AGENCY">รวมทุกหมวด (${getAgencyQuestions(meta.id).length} ข้อ)</option>` + opts;
+      addSel.innerHTML = opts;
+      bulkSel.innerHTML = opts;
+    }
+
+    document.getElementById("startAllAgencyExamBtn").addEventListener("click", () => {
+      switchAgencyTab("exam");
+      document.getElementById("examSubcatSelect").value = "ALL_AGENCY";
+      startExamSession("ALL_AGENCY", false);
+    });
+
+    document.getElementById("reopenSetupBtn").addEventListener("click", () => {
+      document.getElementById("examSetupBar").classList.remove("hidden");
+    });
+
+    window.quickStartSubcat = function(subcatId) {
+      switchAgencyTab("exam");
+      document.getElementById("examSubcatSelect").value = subcatId;
+      startExamSession(subcatId, false);
+    };
+
+    window.jumpAddToSubcat = function(subcatId) {
+      switchAgencyTab("manage");
+      document.getElementById("addSubcatSelect").value = subcatId;
+      document.getElementById("bulkSubcatSelect").value = subcatId;
+    };
+
+    function shuffleArray(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function buildSessionQuestions(sourceList, shuffleQ, shuffleC) {
+      let list = sourceList.map(q => {
+        const indexedOpts = q.options.map((text, origIdx) => ({ text, origIdx }));
+        return { ...q, renderedOptions: shuffleC ? shuffleArray(indexedOpts) : indexedOpts };
+      });
+      if (shuffleQ) list = shuffleArray(list);
+      return list;
+    }
+
+    function startExamSession(subcatSelection, wrongOnly) {
+      const meta = getCurrentAgencyMeta();
+      const agData = getCurrentAgencyData();
+      if (!meta || !agData) return;
+
+      const mode = document.getElementById("examModeSelect").value;
+      const shuffleQ = document.getElementById("shuffleQuestionsChk").checked;
+      const shuffleC = document.getElementById("shuffleChoicesChk").checked;
+
+      let pool = [];
+      let label = "";
+
+      if (wrongOnly) {
+        const wrongIds = Object.keys(agData.wrongPool);
+        pool = getAgencyQuestions(meta.id).filter(q => wrongIds.includes(q.id));
+        label = `ซ้อมข้อที่เคยผิด (${meta.name})`;
+        if (pool.length === 0) {
+          showToast("ยังไม่มีข้อที่เคยตอบผิดในหน่วยงานนี้ครับ");
+          return;
+        }
+      } else if (subcatSelection === "ALL_AGENCY") {
+        pool = getAgencyQuestions(meta.id);
+        label = `รวมทุกหมวด (${meta.name})`;
+      } else {
+        const sc = agData.subcategories.find(s => s.id === subcatSelection);
+        pool = sc ? sc.questions.map(q => ({ ...q, subcatId: sc.id, subcatName: sc.name })) : [];
+        label = sc ? sc.name : "หมวดข้อสอบ";
+      }
+
+      if (pool.length === 0) {
+        showToast("หมวดนี้ยังไม่มีข้อสอบ เพิ่มได้ที่แท็บ 4 ครับ");
+        return;
+      }
+
+      session = { label, mode, questions: buildSessionQuestions(pool, shuffleQ, shuffleC), currentIndex: 0, answers: {}, flags: {}, elapsedSec: 0, submitted: false };
+      document.getElementById("examSessionTitle").textContent = `📝 ${label}`;
+      document.getElementById("activeSessionSummary").textContent = `${session.questions.length} ข้อ • ${mode === "practice" ? "ฝึกทำ (เฉลยทันที)" : "จำลองสอบ"}`;
+      document.getElementById("examSetupBar").classList.add("hidden");
+      document.getElementById("examResultBox").classList.add("hidden");
+      document.getElementById("examArena").classList.remove("hidden");
+
+      clearInterval(timerInterval);
+      updateTimerLabel();
+      timerInterval = setInterval(() => {
+        if (session && !session.submitted) {
+          session.elapsedSec++;
+          updateTimerLabel();
+        }
+      }, 1000);
+      renderQuestionView();
+    }
+
+    function updateTimerLabel() {
+      const sec = session ? session.elapsedSec : 0;
+      const mm = String(Math.floor(sec / 60)).padStart(2, "0");
+      const ss = String(sec % 60).padStart(2, "0");
+      document.getElementById("timerDisplay").textContent = `⏱️ ${mm}:${ss}`;
+    }
+
+    function renderQuestionView() {
+      if (!session) return;
+      const q = session.questions[session.currentIndex];
+      const idx = session.currentIndex;
+      const total = session.questions.length;
+      const chosenOrigIdx = session.answers[q.id];
+
+      document.getElementById("qProgressBadge").textContent = `ข้อที่ ${idx + 1} / ${total}`;
+      document.getElementById("qSubcatBadge").textContent = q.subcatName;
+      document.getElementById("qStem").textContent = q.stem;
+      document.getElementById("flagQuestionBtn").textContent = session.flags[q.id] ? "🚩 ปักธงแล้ว" : "🚩 ปักธง";
+
+      const showImmediate = (session.mode === "practice" && chosenOrigIdx !== undefined) || session.submitted;
+      document.getElementById("qChoices").innerHTML = q.renderedOptions.map(opt => {
+        let cls = "choice-btn";
+        if (chosenOrigIdx === opt.origIdx) cls += " selected";
+        if (showImmediate) {
+          if (opt.origIdx === q.answerIndex) cls += " correct";
+          else if (chosenOrigIdx === opt.origIdx && opt.origIdx !== q.answerIndex) cls += " wrong";
+        }
+        return `<button class="${cls}" onclick="selectChoice(${opt.origIdx})">${opt.text}</button>`;
+      }).join("");
+
+      const expBox = document.getElementById("qExplanation");
+      if (showImmediate) {
+        const isCorrect = chosenOrigIdx === q.answerIndex;
+        expBox.innerHTML = `
+          <div style="margin-bottom:6px;">
+            ${isCorrect ? `<span class="badge badge-success">ถูกต้อง</span>` : `<span class="badge badge-danger">ยังไม่ถูกต้อง</span>`}
+            <span class="badge badge-primary" style="margin-left:6px;">อ้างอิง: ${q.lawRef || "-"}</span>
+          </div>
+          <div>${q.explanation || ""}</div>
+        `;
+        expBox.classList.remove("hidden");
+      } else {
+        expBox.classList.add("hidden");
+      }
+
+      document.getElementById("prevQBtn").disabled = idx === 0;
+      document.getElementById("nextQBtn").disabled = idx === total - 1;
+
+      document.getElementById("qNavStrip").innerHTML = session.questions.map((item, i) => {
+        let dCls = "q-dot";
+        if (i === idx) dCls += " current";
+        if (session.flags[item.id]) dCls += " flagged";
+        else if (session.answers[item.id] !== undefined) dCls += " answered";
+        return `<button class="${dCls}" onclick="goToQuestion(${i})">${i + 1}</button>`;
+      }).join("");
+    }
+
+    window.selectChoice = function(origIdx) {
+      if (!session || session.submitted) return;
+      session.answers[session.questions[session.currentIndex].id] = origIdx;
+      renderQuestionView();
+    };
+
+    window.goToQuestion = function(i) {
+      if (!session) return;
+      session.currentIndex = i;
+      renderQuestionView();
+    };
+
+    document.getElementById("flagQuestionBtn").addEventListener("click", () => {
+      if (!session) return;
+      const q = session.questions[session.currentIndex];
+      session.flags[q.id] = !session.flags[q.id];
+      renderQuestionView();
+    });
+
+    document.getElementById("prevQBtn").addEventListener("click", () => {
+      if (session && session.currentIndex > 0) { session.currentIndex--; renderQuestionView(); }
+    });
+
+    document.getElementById("nextQBtn").addEventListener("click", () => {
+      if (session && session.currentIndex < session.questions.length - 1) { session.currentIndex++; renderQuestionView(); }
+    });
+
+    document.getElementById("beginExamBtn").addEventListener("click", () => {
+      startExamSession(document.getElementById("examSubcatSelect").value, false);
+    });
+
+    document.getElementById("submitExamBtn").addEventListener("click", () => {
+      const agData = getCurrentAgencyData();
+      if (!session || session.submitted || !agData) return;
+      session.submitted = true;
+      clearInterval(timerInterval);
+
+      let correctCount = 0;
+      const total = session.questions.length;
+      const reviewItems = [];
+
+      session.questions.forEach((q, idx) => {
+        const ans = session.answers[q.id];
+        const isRight = ans === q.answerIndex;
+        if (isRight) {
+          correctCount++;
+          delete agData.wrongPool[q.id];
+        } else {
+          agData.wrongPool[q.id] = {
+            id: q.id, subcatName: q.subcatName, stem: q.stem, options: q.options,
+            answerIndex: q.answerIndex, lawRef: q.lawRef, explanation: q.explanation,
+            lastWrongAt: new Date().toISOString()
+          };
+        }
+        reviewItems.push({ idx, q, ans, isRight });
+      });
+
+      const pct = total > 0 ? Math.round((correctCount / total) * 100) : 0;
+      const passMark = pct >= 60;
+
+      agData.history.unshift({
+        id: "att-" + Date.now(), timestamp: new Date().toLocaleString("th-TH"),
+        label: session.label, mode: session.mode === "practice" ? "ฝึกทำ" : "จำลองสอบ",
+        score: correctCount, total, pct, durationSec: session.elapsedSec
+      });
+
+      saveRootState();
+      renderQuestionView();
+
+      const resultBox = document.getElementById("examResultBox");
+      resultBox.innerHTML = `
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+          <div>
+            <h3 style="margin:0 0 4px;">สรุปผล: ${correctCount} / ${total} คะแนน (${pct}%)</h3>
+            <div class="muted">เกณฑ์ 60% • ใช้เวลา ${document.getElementById("timerDisplay").textContent.replace("⏱️ ", "")}</div>
+          </div>
+          <span class="badge ${passMark ? "badge-success" : "badge-danger"}" style="font-size:0.9rem; padding:6px 12px;">
+            ${passMark ? "ผ่านเกณฑ์ 60%+" : "ต่ำกว่าเกณฑ์ 60%"}
+          </span>
+        </div>
+        <div style="margin-top:12px;">
+          ${reviewItems.map(r => `
+            <div style="padding:9px 10px; border-top:1px solid var(--border); font-size:0.92rem;">
+              <strong>ข้อ ${r.idx + 1}:</strong> ${r.q.stem}<br/>
+              <span class="${r.isRight ? "badge badge-success" : "badge badge-danger"}">${r.isRight ? "ถูก" : "ผิด"}</span>
+              <span class="muted">เฉลย: ${r.q.options[r.q.answerIndex] || "-"} (${r.q.lawRef || "-"})</span>
+            </div>
+          `).join("")}
+        </div>
+      `;
+      resultBox.classList.remove("hidden");
+      showToast("บันทึกคะแนนและสถิติแล้วครับ");
+    });
+
+    function renderStatsTab() {
+      const agData = getCurrentAgencyData();
+      if (!agData) return;
+
+      const attempts = agData.history.length;
+      const avgPct = attempts > 0 ? Math.round(agData.history.reduce((sum, h) => sum + h.pct, 0) / attempts) : 0;
+      const wrongKeys = Object.keys(agData.wrongPool);
+
+      document.getElementById("statAttemptsCount").textContent = attempts;
+      document.getElementById("statAvgAccuracy").textContent = avgPct + "%";
+      document.getElementById("statWrongCount").textContent = wrongKeys.length;
+
+      const wrongListEl = document.getElementById("wrongQuestionsList");
+      if (wrongKeys.length === 0) {
+        wrongListEl.innerHTML = `<div class="muted">ยังไม่มีข้อที่เคยตอบผิดสะสมในหน่วยงานนี้ครับ</div>`;
+      } else {
+        wrongListEl.innerHTML = wrongKeys.map(k => {
+          const item = agData.wrongPool[k];
+          return `
+            <div style="padding:12px 14px; border:1px solid var(--border); border-radius:11px; margin-bottom:10px; background:#fff;">
+              <span class="badge badge-accent">${item.subcatName}</span>
+              <span class="badge badge-primary" style="margin-left:6px;">${item.lawRef || "-"}</span>
+              <div style="font-weight:700; margin:6px 0;">${item.stem}</div>
+              <div class="muted" style="font-size:0.88rem;"><strong>เฉลย:</strong> ${item.options[item.answerIndex] || "-"}</div>
+              <div class="muted" style="font-size:0.88rem; margin-top:3px;">${item.explanation || ""}</div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      const tbody = document.getElementById("historyTableBody");
+      if (agData.history.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="5" class="muted">ยังไม่มีประวัติการทำแบบทดสอบ</td></tr>`;
+      } else {
+        tbody.innerHTML = agData.history.map(h => {
+          const mm = String(Math.floor((h.durationSec || 0) / 60)).padStart(2, "0");
+          const ss = String((h.durationSec || 0) % 60).padStart(2, "0");
+          return `<tr><td>${h.timestamp}</td><td>${h.label}</td><td>${h.mode}</td><td><strong>${h.score}/${h.total}</strong> (${h.pct}%)</td><td>${mm}:${ss}</td></tr>`;
+        }).join("");
+      }
+    }
+
+    document.getElementById("practiceWrongBtn").addEventListener("click", () => {
+      switchAgencyTab("exam");
+      startExamSession("ALL_AGENCY", true);
+    });
+
+    document.getElementById("resetStatsBtn").addEventListener("click", () => {
+      const agData = getCurrentAgencyData();
+      if (!agData || !confirm("ยืนยันการล้างประวัติและข้อผิดของหน่วยงานนี้?")) return;
+      agData.history = [];
+      agData.wrongPool = {};
+      saveRootState();
+      renderStatsTab();
+      showToast("ล้างสถิติเรียบร้อยแล้ว");
+    });
+
+    document.getElementById("exportDataBtn").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(rootState, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "nitikorn-3agencies-exam-hub-backup.json";
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("ส่งออกไฟล์ JSON แล้ว");
+    });
+
+    document.getElementById("saveSingleQuestionBtn").addEventListener("click", () => {
+      const agData = getCurrentAgencyData();
+      if (!agData) return;
+
+      const subcatId = document.getElementById("addSubcatSelect").value;
+      const stem = document.getElementById("addStemInput").value.trim();
+      const rawOpts = ["optA", "optB", "optC", "optD", "optE"].map(id => document.getElementById(id).value.trim()).filter(Boolean);
+      const ansIdx = parseInt(document.getElementById("addCorrectSelect").value, 10);
+      const lawRef = document.getElementById("addRefInput").value.trim();
+      const explanation = document.getElementById("addExplainInput").value.trim();
+
+      if (!stem || rawOpts.length < 4) { showToast("กรุณากรอกโจทย์และตัวเลือกอย่างน้อย 4 ข้อครับ"); return; }
+      if (ansIdx >= rawOpts.length) { showToast("เฉลยที่เลือกอยู่นอกช่วงตัวเลือกที่กรอกครับ"); return; }
+
+      const sc = agData.subcategories.find(s => s.id === subcatId);
+      sc.questions.push({ id: subcatId + "-" + Date.now(), stem, options: rawOpts, answerIndex: ansIdx, lawRef, explanation });
+      saveRootState();
+      renderAgencyHub();
+      populateSubcatSelects();
+
+      document.getElementById("addStemInput").value = "";
+      ["optA", "optB", "optC", "optD", "optE", "addRefInput", "addExplainInput"].forEach(id => { document.getElementById(id).value = ""; });
+      showToast(`เพิ่มข้อสอบลง "${sc.name}" แล้ว`);
+    });
+
+    document.getElementById("importQuestionsJsonBtn").addEventListener("click", () => {
+      const agData = getCurrentAgencyData();
+      if (!agData) return;
+
+      const subcatId = document.getElementById("bulkSubcatSelect").value;
+      const raw = document.getElementById("bulkJsonArea").value.trim();
+      if (!raw) { showToast("กรุณาวาง JSON ข้อสอบก่อนครับ"); return; }
+      try {
+        const arr = JSON.parse(raw);
+        if (!Array.isArray(arr) || arr.length === 0) throw new Error("ต้องเป็นอาร์เรย์ข้อสอบ");
+        const sc = agData.subcategories.find(s => s.id === subcatId);
+        let added = 0;
+        arr.forEach((item, i) => {
+          if (item && item.stem && Array.isArray(item.options) && item.options.length >= 2) {
+            sc.questions.push({
+              id: `${subcatId}-${Date.now()}-${i}`, stem: String(item.stem),
+              options: item.options.map(String), answerIndex: typeof item.answerIndex === "number" ? item.answerIndex : 0,
+              lawRef: item.lawRef ? String(item.lawRef) : "", explanation: item.explanation ? String(item.explanation) : ""
+            });
+            added++;
+          }
+        });
+        saveRootState();
+        renderAgencyHub();
+        populateSubcatSelects();
+        showToast(`นำเข้า ${added} ข้อสำเร็จ`);
+      } catch (err) { showToast("รูปแบบ JSON ไม่ถูกต้อง: " + err.message); }
+    });
+
+    document.getElementById("restoreFullJsonBtn").addEventListener("click", () => {
+      const raw = document.getElementById("bulkJsonArea").value.trim();
+      if (!raw) { showToast("กรุณาวาง JSON สำรองข้อมูลก่อนครับ"); return; }
+      try {
+        const parsed = JSON.parse(raw);
+        if (parsed.agencies && typeof parsed.agencies === "object") {
+          rootState = { ...defaultRootState(), ...parsed, agencies: { ...defaultRootState().agencies, ...parsed.agencies } };
+        } else if (Array.isArray(parsed.subcategories)) {
+          rootState.agencies.rd = {
+            subcategories: parsed.subcategories,
+            history: Array.isArray(parsed.history) ? parsed.history : [],
+            wrongPool: parsed.wrongPool && typeof parsed.wrongPool === "object" ? parsed.wrongPool : {}
+          };
+        } else {
+          throw new Error("ไม่พบโครงสร้างข้อมูลที่รองรับ");
+        }
+        saveRootState();
+        syncViewScreens();
+        showToast("กู้คืนข้อมูลเรียบร้อยแล้ว");
+      } catch (err) { showToast("กู้คืนไม่สำเร็จ: " + err.message); }
+    });
+
+    document.getElementById("factoryResetBtn").addEventListener("click", () => {
+      const meta = getCurrentAgencyMeta();
+      if (!meta || !confirm(`ยืนยันการรีเซ็ตข้อมูลของ "${meta.name}" กลับเป็นค่าเริ่มต้น?`)) return;
+      rootState.agencies[meta.id] = makeEmptyAgencyState(meta.id);
+      saveRootState();
+      renderAgencyHub();
+      populateSubcatSelects();
+      showToast(`รีเซ็ตข้อมูลของ "${meta.name}" แล้ว`);
+    });
+
+    syncViewScreens();
+  </script>
+</body>
+</html>
